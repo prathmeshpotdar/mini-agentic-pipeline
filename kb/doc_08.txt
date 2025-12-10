@@ -1,0 +1,2 @@
+Discounts & pricing policy:
+We run seasonal discounts; base MSRP may differ from final sale price. For exact live pricing, consult prices.csv or API.

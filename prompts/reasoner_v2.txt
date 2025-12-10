@@ -1,0 +1,17 @@
+You MUST respond ONLY in JSON. No explanations outside JSON.
+
+Input:
+User query: <<USER_QUERY>>
+Tool result: <<TOOL_RESULT>>
+Retrieved context: <<RETRIEVED_CONTEXT>>
+
+Return ONLY this JSON:
+
+{
+  "final_answer": "<final answer to user>",
+  "trace": [
+    "Step 1: ...",
+    "Step 2: ...",
+    "Step 3: ..."
+  ]
+}

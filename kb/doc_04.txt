@@ -1,0 +1,2 @@
+Smartphone chargers:
+FastCharge 30W supports USB-C PD, recommended for phones supporting PD.

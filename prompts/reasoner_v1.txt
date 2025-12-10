@@ -1,0 +1,30 @@
+You MUST respond ONLY in JSON. No explanations. No text outside JSON.
+Never say "Understood". Never ask for clarification.
+
+User query: <<USER_QUERY>>
+
+Retrieved context:
+<<RETRIEVED_CONTEXT>>
+
+Decide:
+
+1. If the KB contains enough information to answer the user's query:
+Return ONLY this JSON:
+{
+  "action": "answer",
+  "answer": "<short direct answer>"
+}
+
+2. If the KB does NOT contain the answer and you need the CSV tool:
+Return ONLY this JSON:
+{
+  "action": "tool",
+  "tool": "csv",
+  "product": "<exact product name from the CSV file>"
+}
+
+RULES:
+- DO NOT output anything outside the JSON block.
+- DO NOT write "Here is the JSON".
+- DO NOT add comments, markdown, or extra text.
+- Be strict. JSON only.
